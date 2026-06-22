@@ -1,0 +1,191 @@
+:root {
+    color-scheme: light;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f2f6fb;
+    color: #111827;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+.app-shell {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+header {
+    padding: 24px;
+    background: #1e40af;
+    color: white;
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+header p {
+    margin: 0;
+    max-width: 720px;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+nav button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #1f2937;
+    transition: background 0.2s ease;
+}
+
+nav button.active,
+nav button:hover {
+    background: #2563eb;
+    color: white;
+}
+
+main {
+    background: white;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 18px 80px rgba(15, 23, 42, 0.08);
+}
+
+.panel {
+    display: none;
+}
+
+.panel.active {
+    display: block;
+}
+
+.cards {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 18px;
+    background: #fafafa;
+}
+
+.form-group {
+    display: grid;
+    gap: 12px;
+    max-width: 420px;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group button,
+.admin-actions button,
+.student-actions button {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    background: white;
+    font-size: 1rem;
+}
+
+.form-group button,
+.admin-actions button,
+.student-actions button {
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    border: none;
+}
+
+.admin-actions,
+.student-actions {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.results,
+.info-box {
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    padding: 18px;
+    background: #f8fafc;
+}
+
+.hidden {
+    display: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background: #eef2ff;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+}
+
+.status-full {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.status-open {
+    background: #dcfce7;
+    color: #166534;
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    border-radius: 14px;
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    resize: vertical;
+}
+
+@media (max-width: 720px) {
+    .app-shell {
+        padding: 18px;
+    }
+}

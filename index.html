@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Course Registration System</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <header>
+            <h1>University Course Registration</h1>
+            <p>Use the web interface to view departments, courses, students, and manage registrations.</p>
+        </header>
+
+        <nav>
+            <button type="button" id="tab-home" class="active">Home</button>
+            <button type="button" id="tab-student">Student</button>
+            <button type="button" id="tab-admin">Admin</button>
+        </nav>
+
+        <main>
+            <section id="home-panel" class="panel active">
+                <h2>Welcome</h2>
+                <p>This website lets you manage university course registration through a browser-based frontend.</p>
+                <div class="cards">
+                    <div class="card">
+                        <h3>Student Actions</h3>
+                        <ul>
+                            <li>Login with your student ID</li>
+                            <li>View your department courses</li>
+                            <li>Register for and drop courses</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Admin Actions</h3>
+                        <ul>
+                            <li>View departments and courses</li>
+                            <li>Add students and courses</li>
+                            <li>Manage student course enrollments</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="student-panel" class="panel">
+                <h2>Student Portal</h2>
+                <div class="form-group">
+                    <label for="student-id-input">Student ID</label>
+                    <input id="student-id-input" placeholder="S1001" />
+                    <button type="button" id="student-login-btn">Login</button>
+                </div>
+                <div id="student-dashboard" class="hidden">
+                    <div class="info-box" id="student-info"></div>
+                    <div class="student-actions">
+                        <button type="button" id="show-dept-courses-btn">View Department Courses</button>
+                        <button type="button" id="student-register-btn">Register Course</button>
+                        <button type="button" id="student-drop-btn">Drop Course</button>
+                        <button type="button" id="student-view-registered-btn">View Registered Courses</button>
+                    </div>
+                    <div id="student-results" class="results"></div>
+                </div>
+            </section>
+
+            <section id="admin-panel" class="panel">
+                <h2>Admin Portal</h2>
+                <div class="admin-actions">
+                    <button type="button" id="admin-view-depts-btn">View Departments</button>
+                    <button type="button" id="admin-view-students-btn">View Students</button>
+                    <button type="button" id="admin-view-courses-btn">View Courses by Department</button>
+                    <button type="button" id="admin-add-student-btn">Add New Student</button>
+                    <button type="button" id="admin-add-course-btn">Add New Course</button>
+                    <button type="button" id="admin-manage-registration-btn">Manage Student Enrollment</button>
+                    <button type="button" id="admin-search-dept-btn">Search Department</button>
+                </div>
+                <div id="admin-results" class="results"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
